@@ -1,0 +1,302 @@
+# مكتبة rasterio للغة APL
+
+قراءة البيانات النقطية الجغرافية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rasterio`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل rasterio
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد rasterio
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `rasterio`، فلازم تكون متسطبة:
+
+```
+pip install rasterio
+```
+
+## الكلمات اللي بتضيفها
+
+**272 عنصراً عربياً** (الدوال: 271، الثوابت: 1).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `راستيريو_افتح` | `rasterio.open` | دالة |
+| `راستيريو_باند` | `rasterio.Band` | دالة |
+| `راستيريو_باند_2` | `rasterio.band` | دالة |
+| `راستيريو_بروفيليس_افتراضي_G_تيف_بروفيل` | `rasterio.profiles.DefaultGTiffProfile` | دالة |
+| `راستيريو_بروفيليس_بروفيل` | `rasterio.profiles.Profile` | دالة |
+| `راستيريو_بلوت_ادجوست_باند` | `rasterio.plot.adjust_band` | دالة |
+| `راستيريو_بلوت_بلوتينج_يكستينت` | `rasterio.plot.plotting_extent` | دالة |
+| `راستيريو_بلوت_جلب_بلت` | `rasterio.plot.get_plt` | دالة |
+| `راستيريو_بلوت_ريشاب_اس_راستير` | `rasterio.plot.reshape_as_raster` | دالة |
+| `راستيريو_بلوت_ريشاب_اس_يماج` | `rasterio.plot.reshape_as_image` | دالة |
+| `راستيريو_بلوت_شو` | `rasterio.plot.show` | دالة |
+| `راستيريو_بلوت_شو_هيست` | `rasterio.plot.show_hist` | دالة |
+| `راستيريو_ترانسفورم_GCP_ترانسفورمير` | `rasterio.transform.GCPTransformer` | دالة |
+| `راستيريو_ترانسفورم_GDAL_ترانسفورمير_أساس` | `rasterio.transform.GDALTransformerBase` | دالة |
+| `راستيريو_ترانسفورم_GDAL_ترانسفورمير_أساس_أغلق` | `rasterio.transform.GDALTransformerBase.close` | دالة |
+| `راستيريو_ترانسفورم_RPC_ترانسفورمير` | `rasterio.transform.RPCTransformer` | دالة |
+| `راستيريو_ترانسفورم_اري_باوندس` | `rasterio.transform.array_bounds` | دالة |
+| `راستيريو_ترانسفورم_افين_ترانسفورمير` | `rasterio.transform.AffineTransformer` | دالة |
+| `راستيريو_ترانسفورم_تاستيس_ليك_جدال` | `rasterio.transform.tastes_like_gdal` | دالة |
+| `راستيريو_ترانسفورم_ترانسفورم_ميثودس_ميكسين` | `rasterio.transform.TransformMethodsMixin` | دالة |
+| `راستيريو_ترانسفورم_ترانسفورم_ميثودس_ميكسين_فهرس` | `rasterio.transform.TransformMethodsMixin.index` | دالة |
+| `راستيريو_ترانسفورم_ترانسفورم_ميثودس_ميكسين_كسي` | `rasterio.transform.TransformMethodsMixin.xy` | دالة |
+| `راستيريو_ترانسفورم_ترانسفورمير_أساس` | `rasterio.transform.TransformerBase` | دالة |
+| `راستيريو_ترانسفورم_ترانسفورمير_أساس_روكول` | `rasterio.transform.TransformerBase.rowcol` | دالة |
+| `راستيريو_ترانسفورم_ترانسفورمير_أساس_كسي` | `rasterio.transform.TransformerBase.xy` | دالة |
+| `راستيريو_ترانسفورم_جلب_ترانسفورمير` | `rasterio.transform.get_transformer` | دالة |
+| `راستيريو_ترانسفورم_جوارد_ترانسفورم` | `rasterio.transform.guard_transform` | دالة |
+| `راستيريو_ترانسفورم_روكول` | `rasterio.transform.rowcol` | دالة |
+| `راستيريو_ترانسفورم_فروم_باوندس` | `rasterio.transform.from_bounds` | دالة |
+| `راستيريو_ترانسفورم_فروم_جكبس` | `rasterio.transform.from_gcps` | دالة |
+| `راستيريو_ترانسفورم_فروم_وريجين` | `rasterio.transform.from_origin` | دالة |
+| `راستيريو_ترانسفورم_كسي` | `rasterio.transform.xy` | دالة |
+| `راستيريو_تولس_JSON_تسلسل_تول` | `rasterio.tools.JSONSequenceTool` | دالة |
+| `راستيريو_حشو` | `rasterio.pad` | دالة |
+| `راستيريو_دتيبيس_تشيك_دتيب` | `rasterio.dtypes.check_dtype` | دالة |
+| `راستيريو_دتيبيس_جلب_مينيموم_دتيب` | `rasterio.dtypes.get_minimum_dtype` | دالة |
+| `راستيريو_دتيبيس_فاليدات_دتيب` | `rasterio.dtypes.validate_dtype` | دالة |
+| `راستيريو_دتيبيس_كان_كاست_دتيب` | `rasterio.dtypes.can_cast_dtype` | دالة |
+| `راستيريو_دتيبيس_هل_نداري` | `rasterio.dtypes.is_ndarray` | دالة |
+| `راستيريو_دتيبيس_ين_دتيب_مدى` | `rasterio.dtypes.in_dtype_range` | دالة |
+| `راستيريو_دريفيرس_دريفير_فروم_يكستينسيون` | `rasterio.drivers.driver_from_extension` | دالة |
+| `راستيريو_دريفيرس_راستير_دريفير_يكستينسيونس` | `rasterio.drivers.raster_driver_extensions` | دالة |
+| `راستيريو_دريفيرس_هل_بلاكليستيد` | `rasterio.drivers.is_blacklisted` | دالة |
+| `راستيريو_ربك_RPC` | `rasterio.rpc.RPC` | دالة |
+| `راستيريو_ربك_RPC_إلى_جدال` | `rasterio.rpc.RPC.to_gdal` | دالة |
+| `راستيريو_ربك_RPC_إلى_قاموس` | `rasterio.rpc.RPC.to_dict` | دالة |
+| `راستيريو_ربك_RPC_فروم_جدال` | `rasterio.rpc.RPC.from_gdal` | دالة |
+| `راستيريو_ريو_إنشاء_ترانسفورم_هاندلير` | `rasterio.rio.create.transform_handler` | دالة |
+| `راستيريو_ريو_إنشاء_كرس_هاندلير` | `rasterio.rio.create.crs_handler` | دالة |
+| `راستيريو_ريو_خيارات_ابسباث_فوروارد_سلاشيس` | `rasterio.rio.options.abspath_forward_slashes` | دالة |
+| `راستيريو_ريو_خيارات_باوندس_هاندلير` | `rasterio.rio.options.bounds_handler` | دالة |
+| `راستيريو_ريو_خيارات_جيوجسون_نوع_وبت` | `rasterio.rio.options.geojson_type_opt` | دالة |
+| `راستيريو_ريو_خيارات_فروم_ليك_كونتيكست` | `rasterio.rio.options.from_like_context` | دالة |
+| `راستيريو_ريو_خيارات_فيليس_ين_هاندلير` | `rasterio.rio.options.files_in_handler` | دالة |
+| `راستيريو_ريو_خيارات_فيليس_يناوت_هاندلير` | `rasterio.rio.options.files_inout_handler` | دالة |
+| `راستيريو_ريو_خيارات_ليك_هاندلير` | `rasterio.rio.options.like_handler` | دالة |
+| `راستيريو_ريو_خيارات_ملف_ين_هاندلير` | `rasterio.rio.options.file_in_handler` | دالة |
+| `راستيريو_ريو_خيارات_نوداتا_هاندلير` | `rasterio.rio.options.nodata_handler` | دالة |
+| `راستيريو_ريو_خيارات_يديت_نوداتا_هاندلير` | `rasterio.rio.options.edit_nodata_handler` | دالة |
+| `راستيريو_ريو_راستيريز_فيليس_هاندلير` | `rasterio.rio.rasterize.files_handler` | دالة |
+| `راستيريو_ريو_شابيس_فيتور_جين` | `rasterio.rio.shapes.feature_gen` | دالة |
+| `راستيريو_ريو_كالك_اساري` | `rasterio.rio.calc.asarray` | دالة |
+| `راستيريو_ريو_كالك_فونك_مابير` | `rasterio.rio.calc.FuncMapper` | دالة |
+| `راستيريو_ريو_ميرج_ديبريكاتيد_بريسيسيون` | `rasterio.rio.merge.deprecated_precision` | دالة |
+| `راستيريو_ريو_مين_جدال_فيرسيون_كب` | `rasterio.rio.main.gdal_version_cb` | دالة |
+| `راستيريو_ريو_مين_شو_فيرسيونس_كب` | `rasterio.rio.main.show_versions_cb` | دالة |
+| `راستيريو_ريو_مين_كونفيجور_تسجيل` | `rasterio.rio.main.configure_logging` | دالة |
+| `راستيريو_ريو_هيلبيرس_إلى_لوير` | `rasterio.rio.helpers.to_lower` | دالة |
+| `راستيريو_ريو_هيلبيرس_اكتب_فيتوريس` | `rasterio.rio.helpers.write_features` | دالة |
+| `راستيريو_ريو_هيلبيرس_ريسولف_يناوت` | `rasterio.rio.helpers.resolve_inout` | دالة |
+| `راستيريو_ريو_هيلبيرس_كوردس` | `rasterio.rio.helpers.coords` | دالة |
+| `راستيريو_ريو_وفيرفيو_بويلد_هاندلير` | `rasterio.rio.overview.build_handler` | دالة |
+| `راستيريو_ريو_وفيرفيو_جلب_ماكسيموم_وفيرفيو_ليفيل` | `rasterio.rio.overview.get_maximum_overview_level` | دالة |
+| `راستيريو_ريو_يديت_معلومات_تاجس_هاندلير` | `rasterio.rio.edit_info.tags_handler` | دالة |
+| `راستيريو_ريو_يديت_معلومات_ترانسفورم_هاندلير` | `rasterio.rio.edit_info.transform_handler` | دالة |
+| `راستيريو_ريو_يديت_معلومات_كرس_هاندلير` | `rasterio.rio.edit_info.crs_handler` | دالة |
+| `راستيريو_ريو_يديت_معلومات_كل_هاندلير` | `rasterio.rio.edit_info.all_handler` | دالة |
+| `راستيريو_ريو_يديت_معلومات_كولورينتيرب_هاندلير` | `rasterio.rio.edit_info.colorinterp_handler` | دالة |
+| `راستيريو_ريو_ينسب_إحصاءات` | `rasterio.rio.insp.Stats` | دالة |
+| `راستيريو_ريو_ينسب_إحصاءات_2` | `rasterio.rio.insp.stats` | دالة |
+| `راستيريو_ريو_ينسب_مين` | `rasterio.rio.insp.main` | دالة |
+| `راستيريو_ستاك_ستاك` | `rasterio.stack.stack` | دالة |
+| `راستيريو_سيرد_إلى_جسون` | `rasterio.serde.to_json` | دالة |
+| `راستيريو_سيسيون_AWS_سيسيون` | `rasterio.session.AWSSession` | دالة |
+| `راستيريو_سيسيون_AWS_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.AWSSession.get_credential_options` | دالة |
+| `راستيريو_سيسيون_AWS_سيسيون_هاسكريدس` | `rasterio.session.AWSSession.hascreds` | دالة |
+| `راستيريو_سيسيون_GS_سيسيون` | `rasterio.session.GSSession` | دالة |
+| `راستيريو_سيسيون_GS_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.GSSession.get_credential_options` | دالة |
+| `راستيريو_سيسيون_GS_سيسيون_هاسكريدس` | `rasterio.session.GSSession.hascreds` | دالة |
+| `راستيريو_سيسيون_OSS_سيسيون` | `rasterio.session.OSSSession` | دالة |
+| `راستيريو_سيسيون_OSS_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.OSSSession.get_credential_options` | دالة |
+| `راستيريو_سيسيون_OSS_سيسيون_هاسكريدس` | `rasterio.session.OSSSession.hascreds` | دالة |
+| `راستيريو_سيسيون_ازور_سيسيون` | `rasterio.session.AzureSession` | دالة |
+| `راستيريو_سيسيون_ازور_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.AzureSession.get_credential_options` | دالة |
+| `راستيريو_سيسيون_ازور_سيسيون_هاسكريدس` | `rasterio.session.AzureSession.hascreds` | دالة |
+| `راستيريو_سيسيون_بارس_منطقي` | `rasterio.session.parse_bool` | دالة |
+| `راستيريو_سيسيون_دومي_سيسيون` | `rasterio.session.DummySession` | دالة |
+| `راستيريو_سيسيون_دومي_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.DummySession.get_credential_options` | دالة |
+| `راستيريو_سيسيون_دومي_سيسيون_هاسكريدس` | `rasterio.session.DummySession.hascreds` | دالة |
+| `راستيريو_سيسيون_سويفت_سيسيون` | `rasterio.session.SwiftSession` | دالة |
+| `راستيريو_سيسيون_سويفت_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.SwiftSession.get_credential_options` | دالة |
+| `راستيريو_سيسيون_سويفت_سيسيون_هاسكريدس` | `rasterio.session.SwiftSession.hascreds` | دالة |
+| `راستيريو_سيسيون_سيسيون` | `rasterio.session.Session` | دالة |
+| `راستيريو_سيسيون_سيسيون_اوس_ور_دومي` | `rasterio.session.Session.aws_or_dummy` | دالة |
+| `راستيريو_سيسيون_سيسيون_جلب_كريدينتيال_خيارات` | `rasterio.session.Session.get_credential_options` | دالة |
+| `راستيريو_سيسيون_سيسيون_فروم_فوريجن_سيسيون` | `rasterio.session.Session.from_foreign_session` | دالة |
+| `راستيريو_سيسيون_سيسيون_فروم_مسار` | `rasterio.session.Session.from_path` | دالة |
+| `راستيريو_سيسيون_سيسيون_فروم_ينفيرون` | `rasterio.session.Session.from_environ` | دالة |
+| `راستيريو_سيسيون_سيسيون_كلس_فروم_مسار` | `rasterio.session.Session.cls_from_path` | دالة |
+| `راستيريو_سيسيون_سيسيون_هاسكريدس` | `rasterio.session.Session.hascreds` | دالة |
+| `راستيريو_شوتيل_احذف` | `rasterio.shutil.delete` | دالة |
+| `راستيريو_شوتيل_انسخ` | `rasterio.shutil.copy` | دالة |
+| `راستيريو_شوتيل_كوبيفيليس` | `rasterio.shutil.copyfiles` | دالة |
+| `راستيريو_شوتيل_يكسيستس` | `rasterio.shutil.exists` | دالة |
+| `راستيريو_عينة_رتّب_كسي` | `rasterio.sample.sort_xy` | دالة |
+| `راستيريو_عينة_عينة_جين` | `rasterio.sample.sample_gen` | دالة |
+| `راستيريو_فرت_واربيد_VRT` | `rasterio.vrt.WarpedVRT` | دالة |
+| `راستيريو_فيتوريس_باوندس` | `rasterio.features.bounds` | دالة |
+| `راستيريو_فيتوريس_جيوميتري_ماسك` | `rasterio.features.geometry_mask` | دالة |
+| `راستيريو_فيتوريس_جيوميتري_نافذة` | `rasterio.features.geometry_window` | دالة |
+| `راستيريو_فيتوريس_داتاسيت_فيتوريس` | `rasterio.features.dataset_features` | دالة |
+| `راستيريو_فيتوريس_راستيريز` | `rasterio.features.rasterize` | دالة |
+| `راستيريو_فيتوريس_شابيس` | `rasterio.features.shapes` | دالة |
+| `راستيريو_فيتوريس_غربال` | `rasterio.features.sieve` | دالة |
+| `راستيريو_فيتوريس_هل_فاليد_جيوم` | `rasterio.features.is_valid_geom` | دالة |
+| `راستيريو_فيل_فيلنوداتا` | `rasterio.fill.fillnodata` | دالة |
+| `راستيريو_كرس_CRS` | `rasterio.crs.CRS` | دالة |
+| `راستيريو_كرس_CRS_إلى_اوثوريتي` | `rasterio.crs.CRS.to_authority` | دالة |
+| `راستيريو_كرس_CRS_إلى_بروج_4` | `rasterio.crs.CRS.to_proj4` | دالة |
+| `راستيريو_كرس_CRS_إلى_قاموس` | `rasterio.crs.CRS.to_dict` | دالة |
+| `راستيريو_كرس_CRS_إلى_نص` | `rasterio.crs.CRS.to_string` | دالة |
+| `راستيريو_كرس_CRS_إلى_وكت` | `rasterio.crs.CRS.to_wkt` | دالة |
+| `راستيريو_كرس_CRS_إلى_يبسج` | `rasterio.crs.CRS.to_epsg` | دالة |
+| `راستيريو_كرس_CRS_جلب` | `rasterio.crs.CRS.get` | دالة |
+| `راستيريو_كرس_CRS_عناصر` | `rasterio.crs.CRS.items` | دالة |
+| `راستيريو_كرس_CRS_فروم_اوثوريتي` | `rasterio.crs.CRS.from_authority` | دالة |
+| `راستيريو_كرس_CRS_فروم_بروج_4` | `rasterio.crs.CRS.from_proj4` | دالة |
+| `راستيريو_كرس_CRS_فروم_قاموس` | `rasterio.crs.CRS.from_dict` | دالة |
+| `راستيريو_كرس_CRS_فروم_نص` | `rasterio.crs.CRS.from_string` | دالة |
+| `راستيريو_كرس_CRS_فروم_وسير_ينبوت` | `rasterio.crs.CRS.from_user_input` | دالة |
+| `راستيريو_كرس_CRS_فروم_وكت` | `rasterio.crs.CRS.from_wkt` | دالة |
+| `راستيريو_كرس_CRS_فروم_يبسج` | `rasterio.crs.CRS.from_epsg` | دالة |
+| `راستيريو_كوردس_باوندينج_بوكس` | `rasterio.coords.BoundingBox` | دالة |
+| `راستيريو_كوردس_ديسجوينت_باوندس` | `rasterio.coords.disjoint_bounds` | دالة |
+| `راستيريو_كونترول_جراوند_كونترول_بوينت` | `rasterio.control.GroundControlPoint` | دالة |
+| `راستيريو_كونترول_جراوند_كونترول_بوينت_اسديكت` | `rasterio.control.GroundControlPoint.asdict` | دالة |
+| `راستيريو_ماسك_راستير_جيوميتري_ماسك` | `rasterio.mask.raster_geometry_mask` | دالة |
+| `راستيريو_ماسك_ماسك` | `rasterio.mask.mask` | دالة |
+| `راستيريو_ميرج_انسخ_آخر` | `rasterio.merge.copy_last` | دالة |
+| `راستيريو_ميرج_انسخ_أدنى` | `rasterio.merge.copy_min` | دالة |
+| `راستيريو_ميرج_انسخ_أقصى` | `rasterio.merge.copy_max` | دالة |
+| `راستيريو_ميرج_انسخ_أول` | `rasterio.merge.copy_first` | دالة |
+| `راستيريو_ميرج_انسخ_عدد` | `rasterio.merge.copy_count` | دالة |
+| `راستيريو_ميرج_انسخ_مجموع` | `rasterio.merge.copy_sum` | دالة |
+| `راستيريو_ميرج_ميرج` | `rasterio.merge.merge` | دالة |
+| `راستيريو_نوافذ_اتحاد` | `rasterio.windows.union` | دالة |
+| `راستيريو_نوافذ_باوندس` | `rasterio.windows.bounds` | دالة |
+| `راستيريو_نوافذ_ترانسفورم` | `rasterio.windows.transform` | دالة |
+| `راستيريو_نوافذ_تقاطع` | `rasterio.windows.intersection` | دالة |
+| `راستيريو_نوافذ_تكرار_ارجس` | `rasterio.windows.iter_args` | دالة |
+| `راستيريو_نوافذ_تورانجيس` | `rasterio.windows.toranges` | دالة |
+| `راستيريو_نوافذ_جلب_بيانات_نافذة` | `rasterio.windows.get_data_window` | دالة |
+| `راستيريو_نوافذ_راوند_نافذة_إلى_فول_بلوكس` | `rasterio.windows.round_window_to_full_blocks` | دالة |
+| `راستيريو_نوافذ_سوبديفيد` | `rasterio.windows.subdivide` | دالة |
+| `راستيريو_نوافذ_شاب` | `rasterio.windows.shape` | دالة |
+| `راستيريو_نوافذ_فاليدات_طول_قيمة` | `rasterio.windows.validate_length_value` | دالة |
+| `راستيريو_نوافذ_فروم_باوندس` | `rasterio.windows.from_bounds` | دالة |
+| `راستيريو_نوافذ_كروب` | `rasterio.windows.crop` | دالة |
+| `راستيريو_نوافذ_نافذة` | `rasterio.windows.Window` | دالة |
+| `راستيريو_نوافذ_نافذة_تقاطع` | `rasterio.windows.Window.intersection` | دالة |
+| `راستيريو_نوافذ_نافذة_توديكت` | `rasterio.windows.Window.todict` | دالة |
+| `راستيريو_نوافذ_نافذة_تورانجيس` | `rasterio.windows.Window.toranges` | دالة |
+| `راستيريو_نوافذ_نافذة_توسليسيس` | `rasterio.windows.Window.toslices` | دالة |
+| `راستيريو_نوافذ_نافذة_راوند` | `rasterio.windows.Window.round` | دالة |
+| `راستيريو_نوافذ_نافذة_راوند_شاب` | `rasterio.windows.Window.round_shape` | دالة |
+| `راستيريو_نوافذ_نافذة_راوند_لينجثس` | `rasterio.windows.Window.round_lengths` | دالة |
+| `راستيريو_نوافذ_نافذة_راوند_وفسيتس` | `rasterio.windows.Window.round_offsets` | دالة |
+| `راستيريو_نوافذ_نافذة_سطّح` | `rasterio.windows.Window.flatten` | دالة |
+| `راستيريو_نوافذ_نافذة_فروم_سليسيس` | `rasterio.windows.Window.from_slices` | دالة |
+| `راستيريو_نوافذ_نافذة_فهرس` | `rasterio.windows.window_index` | دالة |
+| `راستيريو_نوافذ_نافذة_كروب` | `rasterio.windows.Window.crop` | دالة |
+| `راستيريو_نوافذ_نافذة_ميثودس_ميكسين` | `rasterio.windows.WindowMethodsMixin` | دالة |
+| `راستيريو_نوافذ_نافذة_ميثودس_ميكسين_نافذة` | `rasterio.windows.WindowMethodsMixin.window` | دالة |
+| `راستيريو_نوافذ_نافذة_ميثودس_ميكسين_نافذة_باوندس` | `rasterio.windows.WindowMethodsMixin.window_bounds` | دالة |
+| `راستيريو_نوافذ_نافذة_ميثودس_ميكسين_نافذة_ترانسفورم` | `rasterio.windows.WindowMethodsMixin.window_transform` | دالة |
+| `راستيريو_نوافذ_يفالوات` | `rasterio.windows.evaluate` | دالة |
+| `راستيريو_نوافذ_ينتيرسيكت` | `rasterio.windows.intersect` | دالة |
+| `راستيريو_وارب_اليجنيد_تارجيت` | `rasterio.warp.aligned_target` | دالة |
+| `راستيريو_وارب_ترانسفورم` | `rasterio.warp.transform` | دالة |
+| `راستيريو_وارب_ترانسفورم_باوندس` | `rasterio.warp.transform_bounds` | دالة |
+| `راستيريو_وارب_ترانسفورم_جيوم` | `rasterio.warp.transform_geom` | دالة |
+| `راستيريو_وارب_ريبروجيكت` | `rasterio.warp.reproject` | دالة |
+| `راستيريو_وارب_كالكولات_افتراضي_ترانسفورم` | `rasterio.warp.calculate_default_transform` | دالة |
+| `راستيريو_يرورس_CRS_خطأ` | `rasterio.errors.CRSError` | دالة |
+| `راستيريو_يرورس_GDAL_بيهافيور_تشانج_استثناء` | `rasterio.errors.GDALBehaviorChangeException` | دالة |
+| `راستيريو_يرورس_GDAL_خيار_نوت_يمبليمينتيد_خطأ` | `rasterio.errors.GDALOptionNotImplementedError` | دالة |
+| `راستيريو_يرورس_GDAL_فيرسيون_خطأ` | `rasterio.errors.GDALVersionError` | دالة |
+| `راستيريو_يرورس_RPC_خطأ` | `rasterio.errors.RPCError` | دالة |
+| `راستيريو_يرورس_إحصاءات_خطأ` | `rasterio.errors.StatisticsError` | دالة |
+| `راستيريو_يرورس_باند_وفيرفيو_خطأ` | `rasterio.errors.BandOverviewError` | دالة |
+| `راستيريو_يرورس_ترانسفورم_خطأ` | `rasterio.errors.TransformError` | دالة |
+| `راستيريو_يرورس_ترانسفورم_وارنينج` | `rasterio.errors.TransformWarning` | دالة |
+| `راستيريو_يرورس_داتاسيت_IO_شاب_خطأ` | `rasterio.errors.DatasetIOShapeError` | دالة |
+| `راستيريو_يرورس_داتاسيت_اتريبوت_خطأ` | `rasterio.errors.DatasetAttributeError` | دالة |
+| `راستيريو_يرورس_دريفير_ريجيستراتيون_خطأ` | `rasterio.errors.DriverRegistrationError` | دالة |
+| `راستيريو_يرورس_دريفير_كابابيليتي_خطأ` | `rasterio.errors.DriverCapabilityError` | دالة |
+| `راستيريو_يرورس_راستير_بلوك_خطأ` | `rasterio.errors.RasterBlockError` | دالة |
+| `راستيريو_يرورس_راستيريو_IO_خطأ` | `rasterio.errors.RasterioIOError` | دالة |
+| `راستيريو_يرورس_راستيريو_خطأ` | `rasterio.errors.RasterioError` | دالة |
+| `راستيريو_يرورس_راستيريو_ديبريكاتيون_وارنينج` | `rasterio.errors.RasterioDeprecationWarning` | دالة |
+| `راستيريو_يرورس_ريسامبلينج_الجوريثم_خطأ` | `rasterio.errors.ResamplingAlgorithmError` | دالة |
+| `راستيريو_يرورس_ستاك_خطأ` | `rasterio.errors.StackError` | دالة |
+| `راستيريو_يرورس_شاب_سكيب_وارنينج` | `rasterio.errors.ShapeSkipWarning` | دالة |
+| `راستيريو_يرورس_مسار_خطأ` | `rasterio.errors.PathError` | دالة |
+| `راستيريو_يرورس_ملف_وفيروريت_خطأ` | `rasterio.errors.FileOverwriteError` | دالة |
+| `راستيريو_يرورس_ميرج_خطأ` | `rasterio.errors.MergeError` | دالة |
+| `راستيريو_يرورس_نافذة_خطأ` | `rasterio.errors.WindowError` | دالة |
+| `راستيريو_يرورس_نافذة_يفالواتيون_خطأ` | `rasterio.errors.WindowEvaluationError` | دالة |
+| `راستيريو_يرورس_نوت_جيوريفيرينسيد_وارنينج` | `rasterio.errors.NotGeoreferencedWarning` | دالة |
+| `راستيريو_يرورس_نوداتا_شادو_وارنينج` | `rasterio.errors.NodataShadowWarning` | دالة |
+| `راستيريو_يرورس_وارب_خيارات_خطأ` | `rasterio.errors.WarpOptionsError` | دالة |
+| `راستيريو_يرورس_وارب_وبيراتيون_خطأ` | `rasterio.errors.WarpOperationError` | دالة |
+| `راستيريو_يرورس_واربيد_VRT_خطأ` | `rasterio.errors.WarpedVRTError` | دالة |
+| `راستيريو_يرورس_وبينير_ريجيستراتيون_خطأ` | `rasterio.errors.OpenerRegistrationError` | دالة |
+| `راستيريو_يرورس_وفيرفيو_كريتيون_خطأ` | `rasterio.errors.OverviewCreationError` | دالة |
+| `راستيريو_يرورس_ونسوبورتيد_وبيراتيون` | `rasterio.errors.UnsupportedOperation` | دالة |
+| `راستيريو_يرورس_ينف_خطأ` | `rasterio.errors.EnvError` | دالة |
+| `راستيريو_يرورس_ينفاليد_اري_خطأ` | `rasterio.errors.InvalidArrayError` | دالة |
+| `راستيريو_ينف_GDAL_فيرسيون` | `rasterio.env.GDALVersion` | دالة |
+| `راستيريو_ينف_GDAL_فيرسيون_بارس` | `rasterio.env.GDALVersion.parse` | دالة |
+| `راستيريو_ينف_GDAL_فيرسيون_رونتيم` | `rasterio.env.GDALVersion.runtime` | دالة |
+| `راستيريو_ينف_GDAL_فيرسيون_عند_ليست` | `rasterio.env.GDALVersion.at_least` | دالة |
+| `راستيريو_ينف_ثريد_ينف` | `rasterio.env.ThreadEnv` | دالة |
+| `راستيريو_ينف_جيتينف` | `rasterio.env.getenv` | دالة |
+| `راستيريو_ينف_ديفينف` | `rasterio.env.defenv` | دالة |
+| `راستيريو_ينف_ديلينف` | `rasterio.env.delenv` | دالة |
+| `راستيريو_ينف_ريكوير_جدال_فيرسيون` | `rasterio.env.require_gdal_version` | دالة |
+| `راستيريو_ينف_سيتينف` | `rasterio.env.setenv` | دالة |
+| `راستيريو_ينف_نول_كونتيكست_ماناجير` | `rasterio.env.NullContextManager` | دالة |
+| `راستيريو_ينف_هاسكريدس` | `rasterio.env.hascreds` | دالة |
+| `راستيريو_ينف_هاسينف` | `rasterio.env.hasenv` | دالة |
+| `راستيريو_ينف_ينسور_ينف` | `rasterio.env.ensure_env` | دالة |
+| `راستيريو_ينف_ينسور_ينف_كريدينتياليد` | `rasterio.env.ensure_env_credentialled` | دالة |
+| `راستيريو_ينف_ينسور_ينف_ويث_كريدينتيالس` | `rasterio.env.ensure_env_with_credentials` | دالة |
+| `راستيريو_ينف_ينف` | `rasterio.env.Env` | دالة |
+| `راستيريو_ينف_ينف_افتراضي_خيارات` | `rasterio.env.Env.default_options` | دالة |
+| `راستيريو_ينف_ينف_اوس_كريدس_فروم_كونتيكست_خيارات` | `rasterio.env.Env.aws_creds_from_context_options` | دالة |
+| `راستيريو_ينف_ينف_دريفيرس` | `rasterio.env.Env.drivers` | دالة |
+| `راستيريو_ينف_ينف_فروم_ديفاولتس` | `rasterio.env.Env.from_defaults` | دالة |
+| `راستيريو_ينف_ينف_كتكس_يف_نيديد` | `rasterio.env.env_ctx_if_needed` | دالة |
+| `راستيريو_ينف_ينف_كريدينتياليز` | `rasterio.env.Env.credentialize` | دالة |
+| `راستيريو_ينومس_ترانسفورم_ديريكتيون` | `rasterio.enums.TransformDirection` | دالة |
+| `راستيريو_ينومس_ترانسفورم_ميثود` | `rasterio.enums.TransformMethod` | دالة |
+| `راستيريو_ينومس_ريسامبلينج` | `rasterio.enums.Resampling` | دالة |
+| `راستيريو_ينومس_فوتوميتريك_ينتيرب` | `rasterio.enums.PhotometricInterp` | دالة |
+| `راستيريو_ينومس_كولور_ينتيرب` | `rasterio.enums.ColorInterp` | دالة |
+| `راستيريو_ينومس_كومبريسيون` | `rasterio.enums.Compression` | دالة |
+| `راستيريو_ينومس_ماسك_أعلام` | `rasterio.enums.MaskFlags` | دالة |
+| `راستيريو_ينومس_ميرج_الج` | `rasterio.enums.MergeAlg` | دالة |
+| `راستيريو_ينومس_وفيرفيو_ريسامبلينج` | `rasterio.enums.OverviewResampling` | دالة |
+| `راستيريو_ينومس_وكت_فيرسيون` | `rasterio.enums.WktVersion` | دالة |
+| `راستيريو_ينومس_ينتيرليفينج` | `rasterio.enums.Interleaving` | دالة |
+| `راستيريو_يو_اضمم_ميموري_ملف` | `rasterio.io.ZipMemoryFile` | دالة |
+| `راستيريو_يو_اضمم_ميموري_ملف_افتح` | `rasterio.io.ZipMemoryFile.open` | دالة |
+| `راستيريو_يو_بوفيريد_داتاسيت_وريتير` | `rasterio.io.BufferedDatasetWriter` | دالة |
+| `راستيريو_يو_جلب_وريتير_فور_دريفير` | `rasterio.io.get_writer_for_driver` | دالة |
+| `راستيريو_يو_جلب_وريتير_فور_مسار` | `rasterio.io.get_writer_for_path` | دالة |
+| `راستيريو_يو_داتاسيت_ريدير` | `rasterio.io.DatasetReader` | دالة |
+| `راستيريو_يو_داتاسيت_وريتير` | `rasterio.io.DatasetWriter` | دالة |
+| `راستيريو_يو_ميموري_ملف` | `rasterio.io.MemoryFile` | دالة |
+| `راستيريو_يو_ميموري_ملف_افتح` | `rasterio.io.MemoryFile.open` | دالة |
+| `راستيريو_ينومس_كولور_ينتيرب_Y` | `rasterio.enums.ColorInterp.Y` | ثابت |

@@ -1,0 +1,20 @@
+{
+  "name": "rasterio",
+  "package": "rasterio",
+  "version": "1.0.0",
+  "title": "مكتبة rasterio — قراءة البيانات النقطية الجغرافية للغة APL",
+  "description": "قراءة البيانات النقطية الجغرافية. كلمات عربية للغة APL تلف حزمة rasterio.",
+  "entry": "rasterio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rasterio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rasterio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rasterio"
+}
